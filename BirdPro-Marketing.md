@@ -30,4 +30,32 @@ BirdPro 是一款面向观鸟爱好者与自然摄影者的本地优先 iPhone /
 
 ---
 
+# BirdPro: Turn sightings into a growing private bird gallery
+
 BirdPro is a local-first bird identification and private gallery app for iPhone and iPad. Select a photo, identify the bird online, explore local species records, and organize observations by species—without creating an account.
+
+## Highlights
+
+- **Identify from a photo:** Choose an image with the system photo picker, review the result, and correct the species before saving.
+- **Explore 11,000+ local species records:** Browse names, taxonomy, field marks, behavior, distribution, and conservation information.
+- **Build a private gallery:** Keep observations on your device, organized by species in a gallery that moves from collection overview to photo detail.
+- **No BirdPro account required:** There is no public feed or social profile.
+
+## Credits and membership
+
+New users receive 15 identification credits and may claim 10 more each calendar month.
+
+- Annual membership: ¥59/year in mainland China, auto-renewing, with unlimited identification while active.
+- Lifetime membership: a one-time ¥129 purchase in mainland China, with ongoing unlimited identification in this app.
+
+The App Store purchase sheet shows the authoritative local price and currency. Purchases and Restore Purchases require an internet connection.
+
+## Privacy and data source
+
+Before the first online identification, BirdPro asks for explicit consent. Only after the user agrees does it send the compressed selected photo and a device-derived identifier over HTTPS to the third-party HHOLOVE AI (懂鸟) identification service. Cancelling sends neither item and leaves local features available. See the [BirdPro Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md).
+
+Bird encyclopedia text is provided by [HHOLOVE / 懂鸟](https://ai.open.hhodata.com/), used under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), and formatted for display in the app.
+
+## Support
+
+Visit [BirdPro Support](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Support.md) or submit a general issue in the [Support Center](https://github.com/SiMaJiaoTou/BirdingJournal/issues).
