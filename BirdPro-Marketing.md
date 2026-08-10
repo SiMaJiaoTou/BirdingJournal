@@ -22,6 +22,8 @@ BirdPro 是一款面向观鸟爱好者与自然摄影者的本地优先 iPhone /
 
 首次在线识别前，BirdPro 会先征求明确同意。只有用户点击同意后，压缩后的所选照片和设备派生标识才会通过 HTTPS 发送至第三方“懂鸟 / HHOLOVE AI”识别服务；选择取消不会发送，且仍可使用本地功能。BirdPro 不会将这些数据用于追踪或定向广告。详见 [BirdPro 隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
 
+鸟类百科文本来源于[懂鸟 / HHOLOVE](https://ai.open.hhodata.com/)，依照 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)使用，并已为 App 展示进行排版整理。
+
 ## 支持
 
 访问 [BirdPro 技术支持](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Support.md) 或在 [支持中心](https://github.com/SiMaJiaoTou/BirdingJournal/issues) 提交问题。
