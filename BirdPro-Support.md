@@ -14,6 +14,8 @@ BirdPro is a local-first bird identification and private bird-gallery app. No ac
 
 在线识别需要网络连接。请检查网络后重试；识别结果仅供自然观察参考。
 
+首次在线识别前，BirdPro 会明确说明所选照片与设备派生标识将发送给第三方“懂鸟 / HHOLOVE AI”，并等待你点击同意。选择取消不会发送这些数据，你仍可使用本地功能。
+
 ### 如何恢复购买
 
 打开 App，进入“我的”→“会员与无限识别”，点击“恢复购买”。请使用完成原购买的 Apple ID，并保持联网。
@@ -31,7 +33,7 @@ BirdPro is a local-first bird identification and private bird-gallery app. No ac
 
 ## 联系支持
 
-请在 [BirdPro 支持中心](https://github.com/SiMaJiaoTou/BirdingJournal/issues) 提交问题，并注明设备型号、系统版本、App 版本和复现步骤。不要在公开 issue 中上传照片、设备标识或其他敏感信息；需要时我们会提供私密沟通方式。
+一般技术问题请在 [BirdPro 支持中心](https://github.com/SiMaJiaoTou/BirdingJournal/issues) 提交，并注明设备型号、系统版本、App 版本和复现步骤。隐私、访问或删除请求请直接发送至 [twotheegg@gmail.com](mailto:twotheegg@gmail.com)。不要在公开 issue 中上传照片、设备标识或其他敏感信息。
 
 ## Policies
 
@@ -43,7 +45,7 @@ BirdPro is a local-first bird identification and private bird-gallery app. No ac
 ## English FAQ
 
 - **Photo picker:** Re-select the image and make sure it has finished downloading to the device.
-- **Identification issues:** Bird identification requires an internet connection. Results are for nature-observation reference only.
+- **Identification issues:** Bird identification requires an internet connection. Before the first online identification, BirdPro asks for explicit consent to send the selected photo and a device-derived identifier to the third-party HHOLOVE AI (懂鸟) service. Cancelling sends neither item and leaves local features available. Results are for nature-observation reference only.
 - **Restore purchases:** Open **Me → Membership & Unlimited Identification → Restore Purchases** while signed in with the Apple ID used for the purchase.
 - **China pricing:** Annual membership is ¥59/year and auto-renews; lifetime membership is a one-time ¥129 purchase. The App Store purchase sheet shows the authoritative local price and currency.
-- **Support:** Open an issue in the [BirdPro Support Center](https://github.com/SiMaJiaoTou/BirdingJournal/issues). Do not post photos or other sensitive information publicly.
+- **Support:** Open an issue in the [BirdPro Support Center](https://github.com/SiMaJiaoTou/BirdingJournal/issues) for general technical help. Email [twotheegg@gmail.com](mailto:twotheegg@gmail.com) for privacy, access, or deletion requests. Do not post photos or other sensitive information publicly.
