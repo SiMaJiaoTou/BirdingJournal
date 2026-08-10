@@ -22,31 +22,31 @@ BirdPro is a local-first bird photo organizer and identification app. This polic
 
 ## 2. 使用目的 / How Information Is Used
 
-上述信息仅用于提供照片影集、返回鸟类识别结果、维护识别次数、防止月度奖励重复领取、验证会员权益、恢复购买和排查服务故障。BirdPro 不会将照片或设备标识用于定向广告。
+BirdPro 将上述信息用于提供照片影集、返回鸟类识别结果、维护识别次数、防止月度奖励重复领取、验证会员权益、恢复购买和排查服务故障。BirdPro 不会将照片或设备标识用于定向广告。懂鸟 / HHOLOVE 的服务协议另行说明，其可能将收到的信息用于改善服务与用户体验，并可能交由关联公司依照其隐私政策处理。
 
-The information above is used only to provide the photo gallery, return bird-identification results, maintain recognition credits, prevent duplicate monthly rewards, verify membership, restore purchases, and troubleshoot service failures. BirdPro does not use photos or device identifiers for targeted advertising.
+BirdPro uses the information above to provide the photo gallery, return bird-identification results, maintain recognition credits, prevent duplicate monthly rewards, verify membership, restore purchases, and troubleshoot service failures. BirdPro does not use photos or device identifiers for targeted advertising. HHOLOVE's service agreement separately states that it may use received information to improve its services and user experience and may provide it to affiliates for handling under its privacy policy.
 
 ## 3. 第三方服务 / Third-Party Services
 
-在线识别由[懂鸟 / HHOLOVE AI](https://ai.open.hhodata.com/)提供，可查阅其[服务协议](https://ai.open.hhodata.com/AI-agreement.pdf)。AI 识别提供商、Apple StoreKit 与 Apple 网站会依照各自政策处理其收到的信息。照片提交后可能受识别提供商的日志、缓存、安全和合规措施约束；BirdPro 无法控制第三方的全部内部处理。请仅提交你有权处理的照片，且不要在照片中包含不必要的敏感信息。
+在线识别由[懂鸟 / HHOLOVE AI](https://ai.open.hhodata.com/)提供，可查阅其[服务协议](https://ai.open.hhodata.com/AI-agreement.pdf)。该协议说明，服务商可能将收到的信息用于改善服务与用户体验、交由关联公司依照其隐私政策处理，并在法律、安全、学术研究或公共利益等协议列明的情形下披露。AI 识别提供商、Apple StoreKit 与 Apple 网站会依照各自政策处理其收到的信息。照片提交后可能受识别提供商的日志、缓存、安全和合规措施约束；BirdPro 无法控制第三方的全部内部处理。请仅提交你有权处理的照片，且不要在照片中包含不必要的敏感信息。
 
 BirdPro 展示由懂鸟 / HHOLOVE 提供的百科文本时，来源标注为“来源：懂鸟 / HHOLOVE”；该文本依照 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)使用。
 
-Online identification is provided by [HHOLOVE AI (懂鸟)](https://ai.open.hhodata.com/); its [service agreement](https://ai.open.hhodata.com/AI-agreement.pdf) is available online. The AI provider, Apple StoreKit, and Apple's website process information they receive under their own policies. Submitted photos may be subject to the identification provider's logging, caching, security, and compliance practices; BirdPro cannot control every aspect of a third party's internal processing. Submit only photos you are entitled to process and avoid unnecessary sensitive information in them.
+Online identification is provided by [HHOLOVE AI (懂鸟)](https://ai.open.hhodata.com/); its [service agreement](https://ai.open.hhodata.com/AI-agreement.pdf) is available online. The agreement states that the provider may use received information to improve its services and user experience, provide it to affiliates for handling under its privacy policy, and disclose it in circumstances described in the agreement, including legal, security, academic-research, or public-interest grounds. The AI provider, Apple StoreKit, and Apple's website process information they receive under their own policies. Submitted photos may be subject to the identification provider's logging, caching, security, and compliance practices; BirdPro cannot control every aspect of a third party's internal processing. Submit only photos you are entitled to process and avoid unnecessary sensitive information in them.
 
 When BirdPro displays encyclopedia text supplied by HHOLOVE (懂鸟), it is attributed as “Source: HHOLOVE / 懂鸟” and used under the [Creative Commons Attribution 4.0 International license (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 
 ## 4. 你的选择与同意 / Your Choice and Consent
 
-在你明确同意前，BirdPro 不会把所选照片或设备派生标识发送给在线识别服务。你可以取消提示；取消后不会进行该次传输，仍可使用不需要在线识别的本地功能。同意版本会保存在本设备的 App 存储中，以便后续由你主动发起的识别继续进行；卸载 App 会清除这项本地记录。
+在你明确同意前，BirdPro 不会把所选照片或设备派生标识发送给在线识别服务。你可以取消提示；取消后不会进行该次传输，仍可使用不需要在线识别的本地功能。同意版本会保存在本设备的 App 存储中，以便后续由你主动发起的识别继续进行。你可以在“我的”→“会员与无限识别”→“隐私选择”中撤回同意；撤回后，下次在线识别前会再次征求同意。
 
-Before you explicitly consent, BirdPro does not send the selected photo or device-derived identifier to the online identification service. You can cancel the notice; that request will not be transmitted, and local features that do not require online identification remain available. The accepted consent version is stored in the app's local storage so later identifications you initiate can proceed; uninstalling the app clears this local record.
+Before you explicitly consent, BirdPro does not send the selected photo or device-derived identifier to the online identification service. You can cancel the notice; that request will not be transmitted, and local features that do not require online identification remain available. The accepted consent version is stored in the app's local storage so later identifications you initiate can proceed. You can withdraw consent under **Me → Membership & Unlimited Identification → Privacy Choices**; BirdPro will ask again before the next online identification.
 
 ## 5. 保存与删除 / Retention and Deletion
 
-影集、识别次数和设置保存在设备本地；卸载应用会清除应用沙盒中的这些本地数据。第三方已经收到的请求数据适用其自身规则；BirdPro 不承诺一个未经服务商公开确认的固定保存期限。如需提出隐私或删除请求，请通过下方联系方式联系我们，并说明与 BirdPro 有关。
+影集、识别次数和设置保存在设备本地。你可以在“隐私选择”中删除影集照片、缩略图、识别次数、本地设置和在线识别同意；卸载应用也会清除应用沙盒数据。App Store 购买记录由 Apple 管理，不会随本机数据一并删除。第三方已经收到的请求数据适用其自身规则，且懂鸟 / HHOLOVE 的公开协议未给出 BirdPro 可执行的自动删除接口或固定保存期限；“隐私选择”提供删除请求入口，由我们联系服务商处理，但在服务商确认前我们不会承诺已完成第三方删除。
 
-Gallery content, recognition credits, and settings are stored locally on the device; uninstalling the app removes this data from the app sandbox. Request data already received by a third party is subject to that provider's practices; BirdPro does not promise a fixed retention period that the provider has not publicly confirmed. To make a privacy or deletion request, contact us below and identify BirdPro in your request.
+Gallery content, recognition credits, and settings are stored locally on the device. Privacy Choices lets you delete gallery photos, thumbnails, recognition credits, local settings, and online-identification consent; uninstalling the app also clears app-sandbox data. App Store purchase records are managed by Apple and are not deleted with on-device BirdPro data. Request data already received by a third party is subject to that provider's practices, and HHOLOVE's public agreement does not provide BirdPro with an automatic deletion interface or a fixed retention period. Privacy Choices provides a deletion-request link so we can coordinate with the provider, but BirdPro does not claim third-party deletion is complete until the provider confirms it.
 
 ## 6. 安全与政策更新 / Security and Policy Changes
 
