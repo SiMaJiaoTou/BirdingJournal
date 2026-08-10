@@ -20,7 +20,7 @@ BirdPro 是一款面向观鸟爱好者与自然摄影者的本地优先 iPhone /
 
 ## 隐私说明
 
-首次在线识别前，BirdPro 会先征求明确同意。只有用户点击同意后，压缩后的所选照片和设备派生标识才会通过 HTTPS 发送至第三方“懂鸟 / HHOLOVE AI”识别服务；选择取消不会发送，且仍可使用本地功能。BirdPro 不会将这些数据用于追踪或定向广告。详见 [BirdPro 隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
+首次在线识别前，BirdPro 会先征求明确同意。只有用户点击同意后，压缩后的所选照片和设备派生标识才会通过 HTTPS 发送至第三方“懂鸟 / HHOLOVE AI”识别服务；选择取消不会发送，且仍可使用本地功能。服务商协议说明，其可能将收到的信息用于改善服务与用户体验，并可能交由关联公司依照其隐私政策处理。你可以在 App 的“隐私选择”中撤回同意、删除本机数据或发起服务商数据删除请求。详见 [BirdPro 隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
 
 鸟类百科文本来源于[懂鸟 / HHOLOVE](https://ai.open.hhodata.com/)，依照 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)使用，并已为 App 展示进行排版整理。
 
@@ -52,7 +52,7 @@ The App Store purchase sheet shows the authoritative local price and currency. P
 
 ## Privacy and data source
 
-Before the first online identification, BirdPro asks for explicit consent. Only after the user agrees does it send the compressed selected photo and a device-derived identifier over HTTPS to the third-party HHOLOVE AI (懂鸟) identification service. Cancelling sends neither item and leaves local features available. See the [BirdPro Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md).
+Before the first online identification, BirdPro asks for explicit consent. Only after the user agrees does it send the compressed selected photo and a device-derived identifier over HTTPS to the third-party HHOLOVE AI (懂鸟) identification service. HHOLOVE's agreement says it may use received information to improve its services and user experience and may provide it to affiliates under its privacy policy. Cancelling sends neither item and leaves local features available. Privacy Choices lets users withdraw consent, delete on-device data, or start a provider-data deletion request. See the [BirdPro Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md).
 
 Bird encyclopedia text is provided by [HHOLOVE / 懂鸟](https://ai.open.hhodata.com/), used under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), and formatted for display in the app.
 
