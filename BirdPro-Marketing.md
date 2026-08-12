@@ -2,6 +2,8 @@
 
 BirdPro 是一款面向观鸟爱好者与自然摄影者的本地优先 iPhone / iPad App：选取鸟类照片，在线识别鸟种，查阅本地鸟类档案，并按鸟种自动整理成可缩放的私人影集。
 
+BirdPro 不替代 eBird、Merlin 或专业物种调查流程。识别结果用于自然观察参考，用户可以在保存前查看和修正鸟种。
+
 ## 核心功能
 
 - **选照片，识鸟种**：从系统照片选择器导入图片，获得候选鸟种并查看详细资料。
@@ -33,6 +35,8 @@ BirdPro 是一款面向观鸟爱好者与自然摄影者的本地优先 iPhone /
 # BirdPro: Turn sightings into a growing private bird gallery
 
 BirdPro is a local-first bird identification and private gallery app for iPhone and iPad. Select a photo, identify the bird online, explore local species records, and organize observations by species—without creating an account.
+
+BirdPro is not intended to replace eBird, Merlin, or a professional wildlife survey workflow. Identification results are a reference for nature observation, and users can review or correct the species before saving.
 
 ## Highlights
 
