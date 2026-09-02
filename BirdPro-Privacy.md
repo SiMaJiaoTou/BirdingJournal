@@ -6,7 +6,7 @@
 
 Birding Album is a local-first bird photo organizer and identification app. This policy explains how information is handled when the app provides its gallery, AI bird identification, recognition-credit, and membership features.
 
-> **当前服务状态 / Current service status:** 1.1.0（7）的 Release 配置已启用在线鸟类识别。只有你主动选择照片、明确同意传输并发起识别后，App 才会把压缩后的照片和设备派生标识通过 HTTPS 直接发送给懂鸟 / HHOLOVE AI；取消同意不会发送该次数据。该版本不提供 iCloud 影集同步入口，英文百科联网翻译也处于关闭状态，不会向 CloudKit 上传影集或向火山引擎 Ark 发送百科文本。 / Release 1.1.0 (7) enables online bird identification. Only after you deliberately select a photo, explicitly consent, and start identification does the app send the compressed photo and a device-derived identifier directly to HHOLOVE AI over HTTPS. Cancelling consent sends neither item for that request. This release does not expose iCloud gallery sync, and online English encyclopedia translation is disabled; it does not upload the gallery to CloudKit or send encyclopedia text to Volcano Engine Ark.
+> **当前服务状态 / Current service status:** 1.1.0（7）的 Release 配置已启用在线鸟类识别。只有你主动选择照片、明确同意传输并发起识别后，App 才会把压缩后的照片和设备派生标识通过 HTTPS 直接发送给懂鸟 / HHOLOVE AI；取消同意不会发送该次数据。该版本不提供 iCloud 影集同步入口，也不会继续同步或新上传影集内容；英文百科联网翻译也处于关闭状态，不会向火山引擎 Ark 发送百科文本。如果你曾使用提供 iCloud 影集同步的旧版本，升级不会自动删除旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下的副本。 / Release 1.1.0 (7) enables online bird identification. Only after you deliberately select a photo, explicitly consent, and start identification does the app send the compressed photo and a device-derived identifier directly to HHOLOVE AI over HTTPS. Cancelling consent sends neither item for that request. This release does not expose iCloud gallery sync and neither continues syncing nor newly uploads gallery content. Online English encyclopedia translation is disabled, so it does not send encyclopedia text to Volcano Engine Ark. If you previously used a version that offered iCloud gallery sync, upgrading does not automatically delete copies that version may have left in your Apple Account's private CloudKit database.
 
 公开页面 / Public page: https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md
 
@@ -48,13 +48,21 @@ Before you explicitly consent, Birding Album does not send the selected photo or
 
 ## 5. 保存与删除 / Retention and Deletion
 
-影集照片与缩略图、识别次数和设置保存在设备本地。1.1.0（7）不提供 iCloud 影集同步入口，也不会把这些影集内容上传到 CloudKit。
+影集照片与缩略图、识别次数和设置保存在设备本地。1.1.0（7）不提供 iCloud 影集同步入口，也不会继续同步或新上传影集内容。如果你曾使用提供同步功能的旧版本，旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下副本；升级到 1.1.0（7）、在 App 内清除本机数据或卸载 App 都不会自动删除或证明已经删除这些云端副本。本版本没有查看、枚举或删除这些旧 CloudKit 副本的 App 内入口。
 
-你可以在“隐私选择”中通过两步确认清除本机数据，包括本机影集照片与缩略图、旧识别额度记录与未完成额度操作、本地设置和在线识别同意；旧额度记录删除后，App 按新安装状态显示初始可用次数。App Store 购买记录由 Apple 管理，不会随本机数据一并删除。第三方已经收到的请求数据适用其自身规则，且懂鸟 / HHOLOVE 的公开协议未给出观鸟影集可执行的自动删除接口或固定保存期限；“隐私选择”提供邮件请求入口，由我们联系服务商处理，但在服务商明确确认前不代表第三方删除已经完成。
+你可以在“隐私选择”中通过两步确认清除本机数据，包括本机影集照片与缩略图、旧识别额度记录与未完成额度操作、本地设置和在线识别同意；旧额度记录删除后，App 按新安装状态显示初始可用次数。此操作只影响当前设备，不删除旧 CloudKit 副本，也不删除 Apple 管理的 App Store 购买记录。
 
-Gallery photos and thumbnails, recognition credits, and settings are stored locally on the device. Release 1.1.0 (7) does not expose iCloud gallery sync and does not upload this gallery content to CloudKit.
+如需处理旧版本可能留下的 iCloud App 数据，请先在 iPhone 或 iPad 打开**“设置”→“[你的姓名]”→“iCloud”→“储存空间”或“管理账户储存空间”**。如果列表中出现“观鸟影集 / Birding Album”，点入后再按系统提供的“从 iCloud 删除数据”等选项操作。Apple 的界面名称会因系统版本而异，而且该应用或删除选项未必会显示；操作前请先保留所需副本。此路径由 Apple 管理，当前 1.1.0（7）无法确认、撤销或代为执行。参见 [Apple 的 iCloud 储存空间说明](https://support.apple.com/108922)。若未看到应用或删除选项，请发送邮件至 [twotheegg@gmail.com](mailto:twotheegg@gmail.com)；我们可以协助核查，但不能声称已从 App 内删除云端副本。
 
-Privacy Choices provides a two-step on-device clearing flow for local gallery photos and thumbnails, the old recognition-credit ledger and unfinished credit operations, local settings, and online-identification consent. After the old ledger is removed, the app displays the fresh-install initial allowance. App Store purchase records are managed by Apple and are not deleted with on-device Birding Album data. Request data already received by a third party is subject to that provider's practices, and HHOLOVE's public agreement does not provide Birding Album with an automatic deletion interface or a fixed retention period. Privacy Choices provides an email request link so we can coordinate with the provider, but third-party deletion is not complete until the provider explicitly confirms it.
+第三方已经收到的请求数据适用其自身规则，且懂鸟 / HHOLOVE 的公开协议未给出观鸟影集可执行的自动删除接口或固定保存期限；“隐私选择”提供邮件请求入口，由我们联系服务商处理，但在服务商明确确认前不代表第三方删除已经完成。
+
+Gallery photos and thumbnails, recognition credits, and settings are stored locally on the device. Release 1.1.0 (7) does not expose iCloud gallery sync and neither continues syncing nor newly uploads gallery content. If you previously used a version that offered sync, that version may have left copies in your Apple Account's private CloudKit database. Upgrading to 1.1.0 (7), clearing on-device data, or uninstalling the app does not automatically delete—or prove deletion of—those cloud copies. This release has no in-app interface to view, enumerate, or delete them.
+
+Privacy Choices provides a two-step on-device clearing flow for local gallery photos and thumbnails, the old recognition-credit ledger and unfinished credit operations, local settings, and online-identification consent. After the old ledger is removed, the app displays the fresh-install initial allowance. This affects only the current device; it does not delete old CloudKit copies or Apple-managed App Store purchase records.
+
+To address iCloud app data that an earlier version may have left, first open **Settings → [your name] → iCloud → Storage or Manage Account Storage** on iPhone or iPad. If Birding Album appears, open it and follow any system option such as Delete Data from iCloud. Labels vary by OS version, and the app or a deletion option might not be shown; preserve any copy you need before deleting. Apple manages this path, and Release 1.1.0 (7) cannot verify, undo, or perform the action for you. See [Apple's iCloud storage guidance](https://support.apple.com/108922). If the app or deletion control does not appear, email [twotheegg@gmail.com](mailto:twotheegg@gmail.com). We can help investigate but cannot claim that the current app deleted a cloud copy.
+
+Request data already received by a third party is subject to that provider's practices, and HHOLOVE's public agreement does not provide Birding Album with an automatic deletion interface or a fixed retention period. Privacy Choices provides an email request link so we can coordinate with the provider, but third-party deletion is not complete until the provider explicitly confirms it.
 
 ## 6. 安全与政策更新 / Security and Policy Changes
 

@@ -24,9 +24,9 @@
 
 首次在线识别前，观鸟影集会先征求明确同意。只有用户点击同意并主动发起后，压缩后的所选照片和设备派生标识才会通过 HTTPS 从 App 直接发送至第三方“懂鸟 / HHOLOVE AI”识别服务；选择取消不会发送，且仍可使用本地功能。服务商协议说明，其可能将收到的信息用于改善服务与用户体验，并可能交由关联公司依照其隐私政策处理。观鸟影集不承诺服务商固定的保存期限或自动删除结果。你可以在 App 的“隐私选择”中撤回同意、删除本机数据或发起服务商数据删除请求。
 
-1.1.0（7）的影集保存在本机，不提供 iCloud 同步入口；英文百科联网翻译也处于关闭状态，不会向 CloudKit 上传影集或向火山引擎 Ark 发送百科文本。完整处理方式见[观鸟影集隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
+1.1.0（7）的影集保存在本机，不提供 iCloud 同步入口，也不会继续同步或新上传影集内容；英文百科联网翻译也处于关闭状态，不会向火山引擎 Ark 发送百科文本。旧版同步功能可能曾在用户 Apple Account 的私有 CloudKit 数据库中留下副本；升级、本机清除或卸载不会自动删除这些副本，当前版本也不能在 App 内查看或删除。处理路径与限制见[观鸟影集隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
 
-鸟类百科文本来源于[懂鸟 / HHOLOVE](https://ai.open.hhodata.com/)，依照 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)使用，并已为 App 展示进行排版整理。
+鸟类百科文本来源于[懂鸟 / HHOLOVE](https://ai.open.hhodata.com/)，依照 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)使用，并已为 App 展示进行整理与改编。
 
 ## 支持
 
@@ -60,9 +60,9 @@ The App Store purchase sheet shows the authoritative local price and currency. P
 
 Before the first online identification, Birding Album asks for explicit consent. Only after the user agrees and deliberately starts identification does it send the compressed selected photo and a device-derived identifier directly from the app over HTTPS to the third-party HHOLOVE AI (懂鸟) identification service. HHOLOVE's agreement says it may use received information to improve its services and user experience and may provide it to affiliates under its privacy policy. Birding Album does not promise a fixed provider retention period or automatic provider deletion. Cancelling sends neither item and leaves local features available. Privacy Choices lets users withdraw consent, delete on-device data, or start a provider-data deletion request.
 
-Release 1.1.0 (7) keeps the gallery on the device and does not expose iCloud sync. Online English encyclopedia translation is also disabled, so this release does not upload gallery content to CloudKit or send encyclopedia text to Volcano Engine Ark. See the [Birding Album Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md) for details.
+Release 1.1.0 (7) keeps the gallery on the device, does not expose iCloud sync, and neither continues syncing nor newly uploads gallery content. Online English encyclopedia translation is also disabled, so this release does not send encyclopedia text to Volcano Engine Ark. Earlier sync functionality may have left copies in a user's Apple Account private CloudKit database; updating, clearing local data, or uninstalling does not automatically delete those copies, and the current app cannot view or delete them. See the [Birding Album Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md) for the Apple-managed path and its limits.
 
-Bird encyclopedia text is provided by [HHOLOVE / 懂鸟](https://ai.open.hhodata.com/), used under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), and formatted for display in the app.
+Bird encyclopedia text is provided by [HHOLOVE / 懂鸟](https://ai.open.hhodata.com/), used under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), and organized and adapted for display in the app.
 
 ## Support
 

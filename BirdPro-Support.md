@@ -24,7 +24,11 @@ Birding Album is a local-first bird identification and private bird-gallery app.
 
 ### 当前版本是否支持 iCloud 照片同步
 
-1.1.0（7）不提供 iCloud 照片同步入口，影集照片与缩略图保存在本机。该版本也不提供英文百科联网翻译，不会向 CloudKit 上传影集或向火山引擎 Ark 发送百科文本。
+1.1.0（7）不提供 iCloud 照片同步入口，影集照片与缩略图保存在本机；该版本不会继续同步或新上传影集内容。该版本也不提供英文百科联网翻译，不会向火山引擎 Ark 发送百科文本。
+
+如果你曾使用提供 iCloud 影集同步的旧版本，旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下副本。升级、在 App 内清除本机数据或卸载 App 都不会自动删除或证明已经删除这些云端副本；1.1.0（7）也没有查看或删除它们的 App 内入口。
+
+如需处理旧副本，请在 iPhone 或 iPad 打开“设置”→“[你的姓名]”→“iCloud”→“储存空间”或“管理账户储存空间”。如果列表中出现“观鸟影集 / Birding Album”，点入后按系统提供的“从 iCloud 删除数据”等选项操作。系统版本不同，名称会变化，且应用或删除选项未必会显示；操作前请先保留所需副本。详见 [Apple 的 iCloud 储存空间说明](https://support.apple.com/108922)。若未看到应用或删除选项，请邮件联系支持；我们可以协助核查，但当前 App 不能代为删除或确认删除。
 
 ### 如何恢复购买
 
@@ -39,7 +43,7 @@ Birding Album is a local-first bird identification and private bird-gallery app.
 
 ### 如何删除本地数据
 
-影集、识别次数和设置会保存在 App 本地沙盒中。进入“我的”→“会员与无限识别”→“隐私选择”，可以在两步确认后清除本机照片与缩略图、旧识别额度记录与未完成额度操作、本地设置和在线识别同意；旧额度记录删除后，App 按新安装状态显示初始可用次数。Apple 管理的购买记录不会被删除。
+影集、识别次数和设置会保存在 App 本地沙盒中。进入“我的”→“会员与无限识别”→“隐私选择”，可以在两步确认后清除本机照片与缩略图、旧识别额度记录与未完成额度操作、本地设置和在线识别同意；旧额度记录删除后，App 按新安装状态显示初始可用次数。此操作只清除当前设备，不删除旧 CloudKit 副本或 Apple 管理的购买记录。
 
 第三方已经收到的识别请求数据适用其自身保存规则。“隐私选择”中的邮件入口只会发起请求并由我们协调懂鸟 / HHOLOVE；在服务商明确确认前，不代表第三方数据已经删除。
 
@@ -58,9 +62,10 @@ Birding Album is a local-first bird identification and private bird-gallery app.
 
 - **Photo picker:** Re-select the image and make sure it has finished downloading to the device.
 - **Identification issues:** Online identification requires a network connection and depends on HHOLOVE AI (懂鸟) availability. Before the first request, the app asks for explicit consent to send the compressed selected photo and a device-derived identifier directly to HHOLOVE over HTTPS. HHOLOVE's agreement says it may use received information to improve its services and user experience and may provide it to affiliates under its privacy policy. Cancelling sends neither item and leaves local features available. If a request fails, check the connection, select the photo again, and retry. Results are for nature-observation reference only.
-- **iCloud and English translation in this release:** Release 1.1.0 (7) does not expose iCloud photo sync; gallery photos and thumbnails stay on the device. Online English encyclopedia translation is also disabled, so this release does not upload gallery content to CloudKit or send encyclopedia text to Volcano Engine Ark.
+- **iCloud and English translation in this release:** Release 1.1.0 (7) does not expose iCloud photo sync and neither continues syncing nor newly uploads gallery content; gallery photos and thumbnails stay on the device. Online English encyclopedia translation is also disabled, so this release does not send encyclopedia text to Volcano Engine Ark. If an earlier version offered sync, it may have left copies in the Apple Account's private CloudKit database. Updating, clearing local data, or uninstalling does not automatically delete—or prove deletion of—those copies, and 1.1.0 (7) has no in-app interface to view or delete them.
+- **Earlier-version iCloud copies:** On iPhone or iPad, open **Settings → [your name] → iCloud → Storage or Manage Account Storage**. If Birding Album appears, open it and follow any system option such as Delete Data from iCloud. Labels vary by OS version, and the app or deletion option might not appear; preserve any copy you need first. Apple manages this path. See [Apple's iCloud storage guidance](https://support.apple.com/108922). If no app or deletion control appears, email support; we can help investigate, but the current app cannot delete or confirm deletion for you.
 - **Privacy choices:** Open **Me → Membership & Unlimited Identification → Privacy Choices** to withdraw consent, delete on-device Birding Album data, or start a provider-data deletion request.
-- **On-device clearing:** The two-step clearing flow clears local photos and thumbnails, the old credit ledger and unfinished credit operations, local settings, and identification consent. It does not delete Apple-managed purchase records. After the old ledger is removed, the app displays the fresh-install initial allowance.
+- **On-device clearing:** The two-step clearing flow clears local photos and thumbnails, the old credit ledger and unfinished credit operations, local settings, and identification consent. It affects only the current device and does not delete old CloudKit copies or Apple-managed purchase records. After the old ledger is removed, the app displays the fresh-install initial allowance.
 - **Provider deletion:** The email entry starts a request that we coordinate with HHOLOVE. Third-party deletion is not complete until the provider explicitly confirms it.
 - **Restore purchases:** Open **Me → Membership & Unlimited Identification → Restore Purchases** while signed in with the Apple ID used for the purchase.
 - **China pricing:** Annual membership is ¥59/year and auto-renews; lifetime membership is a one-time ¥129 purchase. The App Store purchase sheet shows the authoritative local price and currency.
