@@ -8,7 +8,7 @@
 
 - **选照片，识鸟种**：从系统照片选择器导入图片，获得候选鸟种并查看详细资料。
 - **超过 11,000 种本地鸟类档案**：涵盖中英文名、学名、分类、辨识特征、习性、分布与保护状态等信息。
-- **私人观鸟影集**：照片优先保存在本机，自动按鸟种整理，可从收藏概览逐级放大到照片详情；还可按设备开启私有 iCloud 同步。
+- **私人观鸟影集**：照片保存在本机，自动按鸟种整理，可从收藏概览逐级放大到照片详情。
 - **无需注册账号**：没有公开动态，专注个人观察记录。
 
 ## 识别次数与会员
@@ -24,7 +24,7 @@
 
 首次在线识别前，观鸟影集会先征求明确同意。只有用户点击同意并主动发起后，压缩后的所选照片和设备派生标识才会通过 HTTPS 从 App 直接发送至第三方“懂鸟 / HHOLOVE AI”识别服务；选择取消不会发送，且仍可使用本地功能。服务商协议说明，其可能将收到的信息用于改善服务与用户体验，并可能交由关联公司依照其隐私政策处理。观鸟影集不承诺服务商固定的保存期限或自动删除结果。你可以在 App 的“隐私选择”中撤回同意、删除本机数据或发起服务商数据删除请求。
 
-可选 iCloud 照片同步默认关闭，并与在线识别同意相互独立。同一 Apple 账户的每台设备均需分别开启；开启后照片、缩略图、鸟种和编辑、删除状态进入用户的私有 CloudKit 数据库并占用 iCloud 空间。关闭同步不删除任何已有副本，卸载或仅清本机也不会删除云端内容；账户切换会暂停同步并要求重新确认。完整处理方式见[观鸟影集隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
+1.1.0（7）的影集保存在本机，不提供 iCloud 同步入口；英文百科联网翻译也处于关闭状态，不会向 CloudKit 上传影集或向火山引擎 Ark 发送百科文本。完整处理方式见[观鸟影集隐私政策](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md)。
 
 鸟类百科文本来源于[懂鸟 / HHOLOVE](https://ai.open.hhodata.com/)，依照 [Creative Commons Attribution 4.0 International（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)使用，并已为 App 展示进行排版整理。
 
@@ -44,7 +44,7 @@ Birding Album is not intended to replace eBird, Merlin, or a professional wildli
 
 - **Identify from a photo:** Choose an image with the system photo picker, review the result, and correct the species before saving.
 - **Explore 11,000+ local species records:** Browse names, taxonomy, field marks, behavior, distribution, and conservation information.
-- **Build a private gallery:** Keep observations locally first, organized by species in a gallery that moves from collection overview to photo detail, with private iCloud sync available per device.
+- **Build a private gallery:** Keep observations on the device, organized by species in a gallery that moves from collection overview to photo detail.
 - **No Birding Album account required:** There is no public feed or social profile.
 
 ## Credits and membership
@@ -60,7 +60,7 @@ The App Store purchase sheet shows the authoritative local price and currency. P
 
 Before the first online identification, Birding Album asks for explicit consent. Only after the user agrees and deliberately starts identification does it send the compressed selected photo and a device-derived identifier directly from the app over HTTPS to the third-party HHOLOVE AI (懂鸟) identification service. HHOLOVE's agreement says it may use received information to improve its services and user experience and may provide it to affiliates under its privacy policy. Birding Album does not promise a fixed provider retention period or automatic provider deletion. Cancelling sends neither item and leaves local features available. Privacy Choices lets users withdraw consent, delete on-device data, or start a provider-data deletion request.
 
-Optional iCloud photo sync is off by default and separate from online-identification consent. Each device on the same Apple Account must enable it separately. When enabled, photos, thumbnails, species, edits, and deletion state enter the user's private CloudKit database and count against iCloud storage. Turning sync off deletes no existing copy; uninstalling or clearing only local data does not delete cloud content, and switching Apple Accounts pauses sync and requires confirmation again. See the [Birding Album Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md) for details.
+Release 1.1.0 (7) keeps the gallery on the device and does not expose iCloud sync. Online English encyclopedia translation is also disabled, so this release does not upload gallery content to CloudKit or send encyclopedia text to Volcano Engine Ark. See the [Birding Album Privacy Policy](https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md) for details.
 
 Bird encyclopedia text is provided by [HHOLOVE / 懂鸟](https://ai.open.hhodata.com/), used under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), and formatted for display in the app.
 
