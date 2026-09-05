@@ -1,8 +1,8 @@
 # 观鸟影集技术支持 / Birding Album Support
 
-观鸟影集是一款本地优先的鸟类照片识别与私人影集 App。无需注册账号即可使用。
+观鸟影集是一款影集仅存本机的鸟类照片识别与私人影集 App。无需注册账号即可使用。
 
-Birding Album is a local-first bird identification and private bird-gallery app. No account registration is required.
+Birding Album is a bird identification and private bird-gallery app whose gallery is stored only on the device. No account registration is required.
 
 > **当前服务状态 / Current service status:** 1.1.0（7）的 Release 配置已启用在线鸟类识别。首次识别会先要求明确同意；随后由用户主动选择的压缩鸟照与设备派生标识通过 HTTPS 直接发送给懂鸟 / HHOLOVE AI。 / Online bird identification is enabled in Release 1.1.0 (7). The first identification requires explicit consent; the compressed bird photo the user selects and a device-derived identifier are then sent directly to HHOLOVE AI over HTTPS.
 
@@ -24,7 +24,7 @@ Birding Album is a local-first bird identification and private bird-gallery app.
 
 ### 当前版本是否支持 iCloud 照片同步
 
-1.1.0（7）不提供 iCloud 照片同步入口，影集照片与缩略图保存在本机；该版本不会继续同步或新上传影集内容。该版本也不提供英文百科联网翻译，不会向火山引擎 Ark 发送百科文本。
+1.1.0（7）的影集照片与缩略图仅保存在当前设备。本版本不包含 iCloud / CloudKit 影集功能，不申请或使用 iCloud / CloudKit 权限，也不会向其上传影集内容。该版本也不提供英文百科联网翻译，不会向火山引擎 Ark 发送百科文本。
 
 如果你曾使用提供 iCloud 影集同步的旧版本，旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下副本。升级、在 App 内清除本机数据或卸载 App 都不会自动删除或证明已经删除这些云端副本；1.1.0（7）也没有查看或删除它们的 App 内入口。
 
@@ -62,7 +62,7 @@ Birding Album is a local-first bird identification and private bird-gallery app.
 
 - **Photo picker:** Re-select the image and make sure it has finished downloading to the device.
 - **Identification issues:** Online identification requires a network connection and depends on HHOLOVE AI (懂鸟) availability. Before the first request, the app asks for explicit consent to send the compressed selected photo and a device-derived identifier directly to HHOLOVE over HTTPS. HHOLOVE's agreement says it may use received information to improve its services and user experience and may provide it to affiliates under its privacy policy. Cancelling sends neither item and leaves local features available. If a request fails, check the connection, select the photo again, and retry. Results are for nature-observation reference only.
-- **iCloud and English translation in this release:** Release 1.1.0 (7) does not expose iCloud photo sync and neither continues syncing nor newly uploads gallery content; gallery photos and thumbnails stay on the device. Online English encyclopedia translation is also disabled, so this release does not send encyclopedia text to Volcano Engine Ark. If an earlier version offered sync, it may have left copies in the Apple Account's private CloudKit database. Updating, clearing local data, or uninstalling does not automatically delete—or prove deletion of—those copies, and 1.1.0 (7) has no in-app interface to view or delete them.
+- **iCloud and English translation in this release:** Release 1.1.0 (7) stores gallery photos and thumbnails only on the current device. It includes no iCloud / CloudKit gallery feature and requests or uses no iCloud / CloudKit entitlement. Online English encyclopedia translation is also disabled, so this release does not send encyclopedia text to Volcano Engine Ark. If an earlier version offered sync, it may have left copies in the Apple Account's private CloudKit database. Updating, clearing local data, or uninstalling does not automatically delete—or prove deletion of—those copies, and 1.1.0 (7) has no in-app interface to view or delete them.
 - **Earlier-version iCloud copies:** On iPhone or iPad, open **Settings → [your name] → iCloud → Storage or Manage Account Storage**. If Birding Album appears, open it and follow any system option such as Delete Data from iCloud. Labels vary by OS version, and the app or deletion option might not appear; preserve any copy you need first. Apple manages this path. See [Apple's iCloud storage guidance](https://support.apple.com/108922). If no app or deletion control appears, email support; we can help investigate, but the current app cannot delete or confirm deletion for you.
 - **Privacy choices:** Open **Me → Membership & Unlimited Identification → Privacy Choices** to withdraw consent, delete on-device Birding Album data, or start a provider-data deletion request.
 - **On-device clearing:** The two-step clearing flow clears local photos and thumbnails, the old credit ledger and unfinished credit operations, local settings, and identification consent. It affects only the current device and does not delete old CloudKit copies or Apple-managed purchase records. After the old ledger is removed, the app displays the fresh-install initial allowance.
