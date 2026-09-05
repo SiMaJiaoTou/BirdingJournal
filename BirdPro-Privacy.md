@@ -1,24 +1,24 @@
 # 观鸟影集隐私政策 / Birding Album Privacy Policy
 
-生效日期 / Effective date: 2026-09-01
+生效日期 / Effective date: 2026-09-05
 
-观鸟影集是一款本地优先的鸟类照片整理与识别应用。本政策说明应用在提供照片影集、AI 鸟类识别、识别次数与会员购买功能时如何处理信息。
+观鸟影集是一款影集仅存本机的鸟类照片整理与识别应用。本政策说明应用在提供照片影集、AI 鸟类识别、识别次数与会员购买功能时如何处理信息。
 
-Birding Album is a local-first bird photo organizer and identification app. This policy explains how information is handled when the app provides its gallery, AI bird identification, recognition-credit, and membership features.
+Birding Album is a bird photo organizer and identification app whose gallery is stored only on the device. This policy explains how information is handled when the app provides its gallery, AI bird identification, recognition-credit, and membership features.
 
-> **当前服务状态 / Current service status:** 1.1.0（7）的 Release 配置已启用在线鸟类识别。只有你主动选择照片、明确同意传输并发起识别后，App 才会把压缩后的照片和设备派生标识通过 HTTPS 直接发送给懂鸟 / HHOLOVE AI；取消同意不会发送该次数据。该版本不提供 iCloud 影集同步入口，也不会继续同步或新上传影集内容；英文百科联网翻译也处于关闭状态，不会向火山引擎 Ark 发送百科文本。如果你曾使用提供 iCloud 影集同步的旧版本，升级不会自动删除旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下的副本。 / Release 1.1.0 (7) enables online bird identification. Only after you deliberately select a photo, explicitly consent, and start identification does the app send the compressed photo and a device-derived identifier directly to HHOLOVE AI over HTTPS. Cancelling consent sends neither item for that request. This release does not expose iCloud gallery sync and neither continues syncing nor newly uploads gallery content. Online English encyclopedia translation is disabled, so it does not send encyclopedia text to Volcano Engine Ark. If you previously used a version that offered iCloud gallery sync, upgrading does not automatically delete copies that version may have left in your Apple Account's private CloudKit database.
+> **当前服务状态 / Current service status:** 1.1.0（7）的 Release 配置已启用在线鸟类识别。只有你主动选择照片、明确同意传输并发起识别后，App 才会把压缩后的照片和设备派生标识通过 HTTPS 直接发送给懂鸟 / HHOLOVE AI；取消同意不会发送该次数据。该版本的影集照片与缩略图仅保存在当前设备，不包含 iCloud / CloudKit 影集功能，也不申请或使用 iCloud / CloudKit 权限；英文百科联网翻译也处于关闭状态，不会向火山引擎 Ark 发送百科文本。如果你曾使用提供 iCloud 影集同步的旧版本，升级不会自动删除旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下的副本。 / Release 1.1.0 (7) enables online bird identification. Only after you deliberately select a photo, explicitly consent, and start identification does the app send the compressed photo and a device-derived identifier directly to HHOLOVE AI over HTTPS. Cancelling consent sends neither item for that request. Gallery photos and thumbnails in this release are stored only on the current device. It includes no iCloud / CloudKit gallery feature and requests or uses no iCloud / CloudKit entitlement. Online English encyclopedia translation is disabled, so it does not send encyclopedia text to Volcano Engine Ark. If you previously used a version that offered iCloud gallery sync, upgrading does not automatically delete copies that version may have left in your Apple Account's private CloudKit database.
 
 公开页面 / Public page: https://github.com/SiMaJiaoTou/BirdingJournal/blob/main/BirdPro-Privacy.md
 
 ## 1. 我们处理的信息 / Information We Process
 
-- **照片**：只有在你主动选择照片时，观鸟影集才会读取相应内容。加入影集的照片及缩略图首先保存在应用本地沙盒中。
+- **照片**：只有在你主动选择照片时，观鸟影集才会读取相应内容。加入影集的照片及缩略图仅保存在当前设备的应用本地沙盒中。
 - **AI 识别请求**：首次在线识别前，观鸟影集会先征求你的明确同意。只有你点击“同意并继续”并主动发起识别后，应用才会压缩所选照片，并通过 HTTPS 将其直接发送至第三方“懂鸟 / HHOLOVE AI”鸟类识别服务（`ai.open.hhodata.com`，由两氢一氧（浙江）数字科技有限公司运营）。同一请求还包含由 Apple `identifierForVendor` 派生的设备标识，因此服务商可以把照片与该设备标识关联；该标识不是你的姓名、电话或 Apple ID。
 - **购买信息**：年度会员与终身会员由 Apple StoreKit 处理。观鸟影集读取 Apple 返回并验证的商品和权益状态；应用不会取得你的完整支付卡信息。
 - **识别次数与本地设置**：剩余次数、月度领取记录和未完成的本地操作状态保存在设备上的应用存储中。
 - **联网校时**：领取月度次数时，应用向 `www.apple.com` 发送不含照片或笔记的 HTTPS HEAD 请求，并读取服务器的 `Date` 响应头，以降低修改设备时间重复领取的风险。该网络请求可能向 Apple 暴露常规网络信息，例如 IP 地址和 User-Agent。
 
-- **Photos**: Birding Album accesses only photos you actively select. Photos added to the gallery and their thumbnails are first stored in the app's local sandbox.
+- **Photos**: Birding Album accesses only photos you actively select. Photos added to the gallery and their thumbnails are stored only in the app's local sandbox on the current device.
 - **AI identification requests**: Birding Album asks for your explicit consent before the first online-identification request. Only after you tap “Agree & Continue” and deliberately start identification does the app compress the selected photo and send it directly over HTTPS to the third-party HHOLOVE AI (懂鸟) bird-identification service at `ai.open.hhodata.com`, operated by 两氢一氧（浙江）数字科技有限公司. The same request includes an identifier derived from Apple's `identifierForVendor`, so the provider can associate the photo with that device-derived identifier; it is not your name, phone number, or Apple ID.
 - **Purchase information**: Annual and lifetime membership purchases are processed by Apple StoreKit. Birding Album reads Apple's verified product and entitlement status; the app does not receive your full payment-card details.
 - **Recognition credits and local settings**: Your remaining credits, monthly reward record, and unfinished local-operation state are stored on the device in app storage.
@@ -48,7 +48,7 @@ Before you explicitly consent, Birding Album does not send the selected photo or
 
 ## 5. 保存与删除 / Retention and Deletion
 
-影集照片与缩略图、识别次数和设置保存在设备本地。1.1.0（7）不提供 iCloud 影集同步入口，也不会继续同步或新上传影集内容。如果你曾使用提供同步功能的旧版本，旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下副本；升级到 1.1.0（7）、在 App 内清除本机数据或卸载 App 都不会自动删除或证明已经删除这些云端副本。本版本没有查看、枚举或删除这些旧 CloudKit 副本的 App 内入口。
+影集照片与缩略图、识别次数和设置仅保存在当前设备。1.1.0（7）不包含 iCloud / CloudKit 影集功能，不申请或使用 iCloud / CloudKit 权限，也不会向其上传影集内容。如果你曾使用提供同步功能的旧版本，旧版本可能已在你的 Apple Account 私有 CloudKit 数据库中留下副本；升级到 1.1.0（7）、在 App 内清除本机数据或卸载 App 都不会自动删除或证明已经删除这些云端副本。本版本没有查看、枚举或删除这些旧 CloudKit 副本的 App 内入口。
 
 你可以在“隐私选择”中通过两步确认清除本机数据，包括本机影集照片与缩略图、旧识别额度记录与未完成额度操作、本地设置和在线识别同意；旧额度记录删除后，App 按新安装状态显示初始可用次数。此操作只影响当前设备，不删除旧 CloudKit 副本，也不删除 Apple 管理的 App Store 购买记录。
 
@@ -56,7 +56,7 @@ Before you explicitly consent, Birding Album does not send the selected photo or
 
 第三方已经收到的请求数据适用其自身规则，且懂鸟 / HHOLOVE 的公开协议未给出观鸟影集可执行的自动删除接口或固定保存期限；“隐私选择”提供邮件请求入口，由我们联系服务商处理，但在服务商明确确认前不代表第三方删除已经完成。
 
-Gallery photos and thumbnails, recognition credits, and settings are stored locally on the device. Release 1.1.0 (7) does not expose iCloud gallery sync and neither continues syncing nor newly uploads gallery content. If you previously used a version that offered sync, that version may have left copies in your Apple Account's private CloudKit database. Upgrading to 1.1.0 (7), clearing on-device data, or uninstalling the app does not automatically delete—or prove deletion of—those cloud copies. This release has no in-app interface to view, enumerate, or delete them.
+Gallery photos and thumbnails, recognition credits, and settings are stored only on the current device. Release 1.1.0 (7) includes no iCloud / CloudKit gallery feature, requests or uses no iCloud / CloudKit entitlement, and does not upload gallery content there. If you previously used a version that offered sync, that version may have left copies in your Apple Account's private CloudKit database. Upgrading to 1.1.0 (7), clearing on-device data, or uninstalling the app does not automatically delete—or prove deletion of—those cloud copies. This release has no in-app interface to view, enumerate, or delete them.
 
 Privacy Choices provides a two-step on-device clearing flow for local gallery photos and thumbnails, the old recognition-credit ledger and unfinished credit operations, local settings, and online-identification consent. After the old ledger is removed, the app displays the fresh-install initial allowance. This affects only the current device; it does not delete old CloudKit copies or Apple-managed App Store purchase records.
 
